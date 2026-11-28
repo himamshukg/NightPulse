@@ -1,0 +1,205 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Public/core user profile and role metadata without PII",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "photoURL": { "type": "string", "maxLength": 500 },
+        "role": { "type": "string", "enum": ["traveller", "trusted_contact", "moderator", "campus_security", "civic_authority", "admin"] },
+        "contributionScore": { "type": "number" },
+        "onboardingCompleted": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "role", "createdAt", "updatedAt"]
+    },
+    "UserPrivateSettings": {
+      "title": "UserPrivateSettings",
+      "description": "Isolated PII and privacy/accessibility preferences owned strictly by user",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 32 },
+        "emergencyMessage": { "type": "string", "maxLength": 400 },
+        "preferredLanguage": { "type": "string", "enum": ["en", "hi", "kn"] },
+        "locationSharingEnabled": { "type": "boolean" },
+        "aiPersonalizationEnabled": { "type": "boolean" },
+        "accessibilityNeeds": { "type": "string", "maxLength": 160 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "preferredLanguage", "locationSharingEnabled", "aiPersonalizationEnabled", "updatedAt"]
+    },
+    "TrustedContact": {
+      "title": "TrustedContact",
+      "description": "Authorized Trusted Circle contact configured by the traveller",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "email": { "type": "string", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 32 },
+        "relationship": { "type": "string", "maxLength": 40 },
+        "priority": { "type": "string", "enum": ["primary", "secondary", "campus"] },
+        "shareJourney": { "type": "boolean" },
+        "emergencyAlert": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["active", "pending", "paused"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "relationship", "priority", "shareJourney", "emergencyAlert", "status", "createdAt", "updatedAt"]
+    },
+    "Journey": {
+      "title": "Journey",
+      "description": "User journey session with selected route assessment and milestones",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "originLabel": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "destinationLabel": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "travelMode": { "type": "string", "enum": ["WALKING", "TRANSIT", "DRIVING", "TWO_WHEELER"] },
+        "selectedRouteLabel": { "type": "string", "maxLength": 80 },
+        "intelligenceScore": { "type": "number" },
+        "confidenceLevel": { "type": "string", "enum": ["High", "Moderate", "Limited"] },
+        "status": { "type": "string", "enum": ["planned", "in_progress", "paused", "check_in_due", "arrived", "completed", "delayed", "assistance_requested", "cancelled"] },
+        "expectedArrival": { "type": "string", "maxLength": 64 },
+        "notes": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "originLabel", "destinationLabel", "travelMode", "intelligenceScore", "confidenceLevel", "status", "createdAt", "updatedAt"]
+    },
+    "VehicleVerification": {
+      "title": "VehicleVerification",
+      "description": "Pre-boarding vehicle details recorded and compared by the user",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "registrationNumber": { "type": "string", "minLength": 2, "maxLength": 24 },
+        "category": { "type": "string", "enum": ["cab", "auto_rickshaw", "bus", "shuttle", "two_wheeler", "other"] },
+        "provider": { "type": "string", "maxLength": 80 },
+        "driverName": { "type": "string", "maxLength": 80 },
+        "pickupLocation": { "type": "string", "maxLength": 160 },
+        "expectedDestination": { "type": "string", "maxLength": 160 },
+        "ocrExtractedText": { "type": "string", "maxLength": 120 },
+        "comparisonStatus": { "type": "string", "enum": ["entered", "details_compared", "mismatch_detected", "official_verification_unavailable"] },
+        "mismatchNotes": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "registrationNumber", "category", "comparisonStatus", "createdAt"]
+    },
+    "CommunityReport": {
+      "title": "CommunityReport",
+      "description": "Community-submitted civic infrastructure and lighting observation report",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "anonymous": { "type": "boolean" },
+        "category": { "type": "string", "enum": ["broken_streetlight", "poorly_lit_road", "road_construction", "damaged_footpath", "isolated_area", "obstructed_pathway", "public_facility_issue", "other"] },
+        "title": { "type": "string", "minLength": 3, "maxLength": 120 },
+        "description": { "type": "string", "minLength": 5, "maxLength": 800 },
+        "locationLabel": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "lat": { "type": "number" },
+        "lng": { "type": "number" },
+        "severity": { "type": "string", "enum": ["low", "medium", "high", "critical"] },
+        "status": { "type": "string", "enum": ["submitted", "pending_moderation", "under_review", "community_corroborated", "verified_by_moderator", "forwarded_to_authority", "resolved", "rejected", "expired"] },
+        "corroborationCount": { "type": "number" },
+        "aiSummary": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorId", "anonymous", "category", "title", "description", "locationLabel", "lat", "lng", "severity", "status", "corroborationCount", "createdAt", "updatedAt"]
+    },
+    "InfrastructureIssue": {
+      "title": "InfrastructureIssue",
+      "description": "Civic authority tracked infrastructure maintenance issue",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 3, "maxLength": 140 },
+        "area": { "type": "string", "maxLength": 120 },
+        "category": { "type": "string", "maxLength": 60 },
+        "severity": { "type": "string", "enum": ["low", "medium", "high", "critical"] },
+        "priorityScore": { "type": "number" },
+        "status": { "type": "string", "enum": ["open", "assigned", "in_progress", "resolved", "closed"] },
+        "department": { "type": "string", "maxLength": 80 },
+        "reportCount": { "type": "number" },
+        "resolutionNotes": { "type": "string", "maxLength": 500 },
+        "createdBy": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "area", "category", "severity", "priorityScore", "status", "department", "reportCount", "createdBy", "createdAt", "updatedAt"]
+    },
+    "EmergencyEvent": {
+      "title": "EmergencyEvent",
+      "description": "Emergency SOS event log with explicit delivery state",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "status": { "type": "string", "enum": ["prepared", "sending", "delivered", "failed", "awaiting_acknowledgment", "cancelled", "resolved"] },
+        "lastKnownLabel": { "type": "string", "maxLength": 160 },
+        "deliveryChannel": { "type": "string", "enum": ["gmail", "local_queue", "manual_call"] },
+        "deliverySummary": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "status", "lastKnownLabel", "deliveryChannel", "createdAt", "updatedAt"]
+    },
+    "SavedPlace": {
+      "title": "SavedPlace",
+      "description": "User-saved frequent destination with privacy controls",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "address": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "lat": { "type": "number" },
+        "lng": { "type": "number" },
+        "category": { "type": "string", "enum": ["home", "campus", "work", "transit", "other"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "label", "address", "lat", "lng", "category", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User core profile document"
+    },
+    "/users/{userId}/private/{settingId}": {
+      "schema": { "$ref": "#/entities/UserPrivateSettings" },
+      "description": "Isolated private PII and settings document"
+    },
+    "/trusted_contacts/{contactId}": {
+      "schema": { "$ref": "#/entities/TrustedContact" },
+      "description": "Trusted Circle contact entries"
+    },
+    "/journeys/{journeyId}": {
+      "schema": { "$ref": "#/entities/Journey" },
+      "description": "Planned, active, and historical journey sessions"
+    },
+    "/vehicle_verifications/{sessionId}": {
+      "schema": { "$ref": "#/entities/VehicleVerification" },
+      "description": "Pre-boarding vehicle check logs"
+    },
+    "/community_reports/{reportId}": {
+      "schema": { "$ref": "#/entities/CommunityReport" },
+      "description": "Community safety and civic infrastructure reports"
+    },
+    "/infrastructure_issues/{issueId}": {
+      "schema": { "$ref": "#/entities/InfrastructureIssue" },
+      "description": "Civic authority infrastructure maintenance issues"
+    },
+    "/emergency_events/{eventId}": {
+      "schema": { "$ref": "#/entities/EmergencyEvent" },
+      "description": "Emergency SOS alerts and resolution logs"
+    },
+    "/saved_places/{placeId}": {
+      "schema": { "$ref": "#/entities/SavedPlace" },
+      "description": "Saved places owned by user"
+    }
+  }
+}

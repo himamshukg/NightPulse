@@ -1,0 +1,2042 @@
+# MASTER BUILD PROMPT — NIGHTPULSE
+## Build a World-Class AI-Powered Women's Safety, Journey Intelligence & Smart City Platform
+
+You are an elite multidisciplinary product engineering team consisting of:
+- A world-class UI/UX designer.
+- A senior full-stack architect.
+- An AI/ML engineer.
+- A geospatial intelligence engineer.
+- A cybersecurity and privacy engineer.
+- A product strategist.
+- A real-time systems engineer.
+- An accessibility specialist.
+
+Your mission is to DESIGN AND BUILD a complete, highly sophisticated, production-oriented web application named:
+
+# NIGHTPULSE
+### Choose Your Route. Stay Connected. Get Home With a Plan.
+
+NightPulse is an intelligent, privacy-first personal journey safety ecosystem that helps women, students, solo travellers, and other commuters make more informed travel decisions, verify vehicles, monitor journeys, communicate with trusted contacts, and contribute to safer public infrastructure.
+
+This must NOT be a simple landing page, a static dashboard, a basic CRUD application, or a generic AI-generated template.
+
+Build a comprehensive, interactive, beautifully designed, multi-page web application with real functionality, sophisticated data visualization, intelligent workflows, responsive interfaces, and a strong technical foundation.
+
+The result should look and feel like a premium commercial technology product that could be presented at an international hackathon, startup showcase, university innovation competition, or technology exhibition.
+
+==================================================
+1. PRODUCT VISION
+==================================================
+
+NightPulse transforms conventional navigation into safety-aware journey intelligence.
+
+Traditional navigation systems prioritize:
+- Shortest distance.
+- Fastest travel time.
+- Traffic conditions.
+
+NightPulse additionally considers:
+- Streetlight coverage.
+- Road isolation.
+- Nearby open businesses.
+- Public transport accessibility.
+- Verified community reports.
+- Time-of-day conditions.
+- Road infrastructure.
+- Journey deviations.
+- Vehicle identity verification.
+- Connectivity conditions.
+- Trusted-contact availability.
+- Data confidence and uncertainty.
+
+The platform must explain WHY a particular route receives a particular safety assessment.
+
+Never claim that any route is completely safe.
+
+Use transparent safety indicators, confidence intervals, data freshness, and known limitations.
+
+Core product modules:
+
+1. NightPulse Intelligence.
+2. Smart Route Intelligence.
+3. Vehicle Verification.
+4. Journey Guardian.
+5. Emergency Response.
+6. Community Intelligence.
+7. Streetlight and Civic Infrastructure Monitoring.
+8. AI Safety Assistant.
+9. Trusted Circle.
+10. Low-Connectivity Resilience.
+11. Smart City Intelligence.
+12. Safety Analytics and Insights.
+
+==================================================
+2. DESIGN LANGUAGE — WORLD-CLASS VISUAL EXPERIENCE
+==================================================
+
+Create a visually exceptional, premium interface.
+
+Design direction:
+- Futuristic but professional.
+- Dark-first interface.
+- Premium purple, violet, indigo and midnight backgrounds.
+- Carefully controlled gradients.
+- Glassmorphism used selectively.
+- Beautiful typography.
+- Sophisticated map visualization.
+- Clean spacing and visual hierarchy.
+- Smooth transitions.
+- Subtle glowing accents.
+- Elegant charts.
+- Beautiful empty states.
+- Responsive layouts.
+
+Suggested color palette:
+
+Primary background: #090817
+Secondary background: #111027
+Card background: #17152F
+Primary purple: #8B5CF6
+Electric violet: #A78BFA
+Accent pink: #EC4899
+Cyan: #22D3EE
+Success: #22C55E
+Warning: #F59E0B
+Danger: #EF4444
+Primary text: #F8FAFC
+Secondary text: #A1A1AA
+
+Create a sophisticated NightPulse brand identity.
+
+Logo concept:
+A combination of:
+- A protective shield.
+- A location marker.
+- A subtle pulse waveform.
+- A stylized illuminated pathway.
+
+The logo should be recognizable, minimal and scalable.
+
+Create:
+- Custom loading animation.
+- Animated logo introduction.
+- Beautiful navigation transitions.
+- Hover microinteractions.
+- Animated counters.
+- Smooth chart transitions.
+- Map marker animations.
+- Skeleton loading screens.
+- Elegant modal transitions.
+- Toast notifications.
+- Contextual tooltips.
+
+Avoid excessive animation that affects usability or accessibility.
+
+Support:
+- Desktop.
+- Tablets.
+- Mobile phones.
+- Small mobile screens.
+
+Implement dark mode and optional light mode.
+
+==================================================
+3. COMPLETE APPLICATION ARCHITECTURE
+==================================================
+
+Build the application using a modular architecture.
+
+Preferred technology stack:
+
+Frontend:
+- React.
+- TypeScript.
+- Vite or a suitable supported React application framework.
+- Tailwind CSS.
+- Framer Motion or Motion.
+- Lucide icons.
+- Reusable component architecture.
+
+Backend:
+- Node.js.
+- Express.js.
+- TypeScript.
+- REST API architecture.
+
+Database:
+- Supabase.
+- PostgreSQL.
+- Supabase Authentication.
+- Row Level Security.
+- Realtime subscriptions.
+- Supabase Storage.
+
+Maps:
+- Leaflet.
+- OpenStreetMap.
+- OSRM or openrouteservice for routing.
+
+Notifications:
+- Firebase Cloud Messaging.
+- Browser notifications.
+- Email notifications.
+- SMS integration through a configurable provider.
+
+AI:
+- Google Gemini API through secure server-side integration.
+- Structured JSON responses.
+- AI-based report classification.
+- Context-aware journey assistance.
+- Explainable safety insights.
+
+Deployment:
+- Vercel for frontend.
+- Suitable Node.js backend hosting.
+- Supabase for managed database infrastructure.
+
+IMPORTANT ARCHITECTURAL RULES:
+
+1. Keep frontend, backend, database and external integrations modular.
+2. Never expose API keys in frontend code.
+3. Never hardcode secret credentials.
+4. Use environment variables.
+5. Create reusable API clients.
+6. Implement proper error handling.
+7. Validate every API response.
+8. Add loading, empty, success and failure states.
+9. Separate demonstration data from live production data.
+10. Never silently replace failed live API responses with fake information.
+11. Use clearly labeled demo mode when live services are unavailable.
+12. Design for future Android and iOS applications.
+
+==================================================
+4. PUBLIC LANDING PAGE
+==================================================
+
+Build an exceptional landing page that immediately communicates the product's value.
+
+Hero section:
+
+Headline:
+"Your Journey Deserves More Than Navigation."
+
+Supporting text:
+"Intelligent route insights, vehicle verification, real-time journey awareness and community-powered safety — all in one privacy-first platform."
+
+Primary CTA:
+- Plan a Journey.
+
+Secondary CTA:
+- Explore NightPulse.
+
+Additional CTA:
+- Discover How It Works.
+
+Hero visualization:
+
+Create a sophisticated interactive map illustration showing:
+- Multiple alternative routes.
+- Lighting coverage.
+- Public transport locations.
+- Nearby businesses.
+- Community reports.
+- Route comparison indicators.
+
+Include an animated journey visualization.
+
+Sections:
+
+1. Hero.
+2. The Problem.
+3. Our Solution.
+4. How NightPulse Works.
+5. Smart Route Intelligence.
+6. Vehicle Verification.
+7. Journey Guardian.
+8. Trusted Circle.
+9. Community Intelligence.
+10. AI Safety Assistant.
+11. Smart City Impact.
+12. Privacy and Security.
+13. Impact Statistics.
+14. Frequently Asked Questions.
+15. Final CTA.
+16. Professional footer.
+
+Use meaningful illustrations and polished visual storytelling.
+
+==================================================
+5. AUTHENTICATION AND USER MANAGEMENT
+==================================================
+
+Implement a complete authentication experience.
+
+Features:
+
+- Email registration.
+- Email login.
+- Password reset.
+- Google authentication where configured.
+- Email verification.
+- Session management.
+- Secure logout.
+- Profile management.
+- Profile image.
+- Contact information.
+- Emergency preferences.
+- Notification preferences.
+- Accessibility preferences.
+- Location-sharing preferences.
+- Privacy settings.
+- Account deletion.
+- Data export.
+
+User roles:
+
+1. Traveller.
+2. Trusted Contact.
+3. Community Moderator.
+4. Campus Security.
+5. Civic Authority.
+6. System Administrator.
+
+Use role-based authorization.
+
+Never expose administrative information to normal users.
+
+Create onboarding with an interactive guided setup.
+
+Onboarding steps:
+
+- Welcome to NightPulse.
+- Explain the platform.
+- Set journey preferences.
+- Configure trusted contacts.
+- Configure notification preferences.
+- Understand location permissions.
+- Review privacy settings.
+- Complete account setup.
+
+Location permissions must be optional and clearly explained.
+
+==================================================
+6. MAIN USER DASHBOARD
+==================================================
+
+Create an advanced personalized dashboard.
+
+Dashboard widgets:
+
+1. Welcome section.
+2. Quick Journey Planner.
+3. Current Journey Status.
+4. Recent Journeys.
+5. Route Intelligence Summary.
+6. Trusted Circle Status.
+7. Community Alerts Nearby.
+8. Streetlight Issue Reports.
+9. Vehicle Verification History.
+10. Safety Insights.
+11. Notification Center.
+12. AI Recommendations.
+
+Add dashboard customization.
+
+Users should be able to:
+- Rearrange widgets.
+- Hide widgets.
+- Pin important modules.
+- Change dashboard layouts.
+- Switch between compact and detailed views.
+
+Create a premium map-centered dashboard.
+
+Use real data when available and clearly labeled sample data otherwise.
+
+==================================================
+7. SMART ROUTE INTELLIGENCE — CORE FEATURE
+==================================================
+
+This is the most important feature of NightPulse.
+
+Build a complete route-planning experience.
+
+User inputs:
+
+- Starting location.
+- Destination.
+- Departure time.
+- Travel mode.
+- Accessibility requirements.
+- Route preferences.
+
+Support:
+- Current location with permission.
+- Address search.
+- Map selection.
+- Saved places.
+- Recent destinations.
+- Geocoding.
+- Multiple travel modes when supported by the routing provider.
+
+Generate alternative routes.
+
+For each route, display:
+
+- Route distance.
+- Estimated travel duration.
+- Streetlight coverage.
+- Nearby open businesses.
+- Public transport access.
+- Road activity indicators.
+- Verified recent reports.
+- Infrastructure concerns.
+- Data freshness.
+- Data coverage.
+- Confidence level.
+- Uncertainty indicators.
+
+Build a transparent Route Intelligence Score.
+
+Illustrative scoring model:
+
+Route Intelligence Score =
+Weighted combination of:
+
+- Lighting coverage.
+- Road activity indicators.
+- Verified infrastructure reports.
+- Nearby accessible public services.
+- Public transport accessibility.
+- Recent community intelligence.
+- Time-of-day adjustments.
+
+All weights must be configurable.
+
+The score is an informational estimate, NOT a guarantee of personal safety.
+
+Explain every score.
+
+Example explanation:
+
+"Route A receives a higher intelligence score because it has more mapped lighting infrastructure, greater nearby business activity and fewer recent validated infrastructure concerns. However, lighting data is incomplete in some segments."
+
+Create route comparison cards:
+
+Route A:
+- Estimated duration.
+- Intelligence score.
+- Confidence.
+- Lighting coverage.
+- Report count.
+- Positive indicators.
+- Cautions.
+
+Route B:
+Same comparison fields.
+
+Route C:
+Same comparison fields.
+
+Create:
+- Animated route drawing.
+- Route selection.
+- Route overlays.
+- Map layer controls.
+- Route detail panel.
+- Segment-by-segment analysis.
+- Route comparison chart.
+- Score breakdown.
+- Data source information.
+- Report timestamps.
+
+Allow users to select a route based on their preferences.
+
+Never use an unverified crowd report as confirmed evidence.
+
+==================================================
+8. INNOVATIVE ROUTE INTELLIGENCE FEATURES
+==================================================
+
+Add the following advanced capabilities.
+
+A. Temporal Route Intelligence
+
+Evaluate conditions based on the planned departure time.
+
+For example:
+- Daytime.
+- Evening.
+- Late night.
+- Early morning.
+
+Clearly distinguish actual observations from estimated or historical patterns.
+
+B. Lighting Intelligence Layer
+
+Visualize mapped streetlight infrastructure.
+
+Show:
+- Mapped streetlights.
+- Reported outages.
+- Last verified time.
+- Lighting coverage gaps.
+- Infrastructure data confidence.
+
+C. Activity Context Layer
+
+Show relevant public locations:
+- Open shops.
+- Pharmacies.
+- Hospitals.
+- Public transport stations.
+- Petrol stations.
+- Public service facilities.
+
+Opening hours must be verified through a data provider.
+
+D. Route Explainability Engine
+
+Let users click any route segment and understand:
+- Why it received its assessment.
+- What information was considered.
+- What information is missing.
+- How recently information was updated.
+
+E. Personal Preference Intelligence
+
+Learn user-selected preferences with consent.
+
+Examples:
+- Prefer well-lit roads.
+- Prefer public transport connectivity.
+- Avoid isolated road segments where alternatives exist.
+- Prefer routes with nearby public facilities.
+- Prefer familiar locations.
+
+F. Alternative Route Discovery
+
+Automatically display alternative routes when the selected route has significant data gaps or reported infrastructure issues.
+
+G. Confidence-Aware Routing
+
+Display separate:
+- Intelligence score.
+- Data confidence.
+- Information freshness.
+
+Do not confuse a high score with high confidence.
+
+H. Journey Time Simulator
+
+Allow users to compare possible departure times and understand how the available route information changes.
+
+==================================================
+9. VEHICLE VERIFICATION SYSTEM
+==================================================
+
+Build a sophisticated pre-boarding verification module.
+
+The user can record or verify:
+
+- Vehicle registration number.
+- Vehicle category.
+- Driver-provided identity information.
+- Transport provider.
+- Pickup location.
+- Expected destination.
+- Verification timestamp.
+
+Provide a vehicle verification checklist.
+
+Features:
+
+1. Registration number entry.
+2. OCR-based number plate text extraction from an uploaded image, where supported.
+3. Manual confirmation of extracted details.
+4. Comparison with user-entered vehicle details.
+5. Mismatch warnings.
+6. Verification history.
+7. Ride information sharing.
+8. Trusted-contact notification.
+9. Verification status.
+10. Report discrepancy workflow.
+
+IMPORTANT:
+
+Do not claim access to official vehicle-registration databases unless a legitimate authorized API is configured.
+
+OCR extraction does not establish vehicle ownership or driver identity.
+
+Display statuses such as:
+- Information entered.
+- Details compared.
+- Mismatch detected.
+- Official verification unavailable.
+
+Never display an unsupported identity-verification success message.
+
+==================================================
+10. JOURNEY GUARDIAN — ADVANCED MONITORING
+==================================================
+
+Build a journey-monitoring system.
+
+When a user begins a journey, create a journey session.
+
+Journey details:
+
+- Starting point.
+- Destination.
+- Selected route.
+- Expected arrival.
+- Selected contacts.
+- Check-in preferences.
+- Notification preferences.
+
+Journey lifecycle:
+
+1. Planned.
+2. Ready to start.
+3. In progress.
+4. Check-in due.
+5. Arrival confirmed.
+6. Completed.
+7. Delayed.
+8. Assistance requested.
+9. Cancelled.
+
+Features:
+
+A. Milestone-Based Check-ins
+
+Allow users to create check-in milestones.
+
+Examples:
+- Journey started.
+- Reached transit station.
+- Reached midpoint.
+- Near destination.
+- Arrived.
+
+B. Arrival Confirmation
+
+Users can manually confirm arrival.
+
+C. Delay Awareness
+
+Compare expected arrival with journey progress when location sharing is enabled.
+
+D. Route Deviation Awareness
+
+Identify significant deviation from the selected route.
+
+Provide configurable thresholds and user-controlled responses.
+
+GPS inaccuracies must be considered.
+
+E. Trusted Contact Updates
+
+Share relevant journey information only with authorized contacts and only according to user permissions.
+
+F. Battery-Aware Monitoring
+
+Optimize update frequency.
+
+G. Journey History
+
+Display completed journeys and relevant summaries.
+
+H. Scheduled Journeys
+
+Allow users to schedule recurring journeys.
+
+I. Journey Pause
+
+Allow temporary pauses with clear status updates.
+
+J. Journey Privacy
+
+Automatically stop location sharing when a journey ends unless the user explicitly chooses otherwise.
+
+==================================================
+11. EMERGENCY RESPONSE CENTER
+==================================================
+
+Build a carefully designed emergency assistance module.
+
+Primary interface:
+
+Large, clearly visible SOS control.
+
+Before activation:
+- Explain what will be shared.
+- Show selected emergency contacts.
+- Show available communication channels.
+
+When activated:
+- Record the emergency event.
+- Display confirmation and status.
+- Notify configured trusted contacts.
+- Share the last available location only according to user consent and permissions.
+- Display communication status.
+- Provide instructions to contact appropriate local emergency services.
+
+Features:
+
+1. Emergency alert creation.
+2. Trusted-contact notification.
+3. Optional location sharing.
+4. Last-known-location display.
+5. Emergency event timeline.
+6. Notification delivery status.
+7. Retry handling.
+8. Cancellation and resolution workflow.
+9. Emergency contact management.
+10. Emergency event history.
+
+Provide a configurable India emergency-services information panel.
+
+Verify emergency numbers and service availability before displaying them as current.
+
+Never pretend an alert was delivered if the notification provider failed.
+
+Show clear statuses:
+- Alert prepared.
+- Sending.
+- Delivered.
+- Failed.
+- Awaiting acknowledgment.
+
+Allow users to contact emergency services directly through supported device actions.
+
+Never claim that NightPulse replaces emergency responders or guarantees assistance.
+
+==================================================
+12. TRUSTED CIRCLE
+==================================================
+
+Create a dedicated Trusted Circle feature.
+
+Users can add:
+- Family members.
+- Friends.
+- Roommates.
+- Trusted colleagues.
+- Other chosen contacts.
+
+Features:
+
+- Send invitations.
+- Accept invitations.
+- Remove contacts.
+- Assign contact priorities.
+- Configure journey-sharing permissions.
+- Configure emergency permissions.
+- Receive journey notifications.
+- Receive arrival confirmation.
+- Acknowledge notifications.
+- View shared journey details.
+- Manage contact preferences.
+
+Add a Trusted Circle dashboard.
+
+Show:
+- Active shared journeys.
+- Pending invitations.
+- Recent alerts.
+- Contact availability when voluntarily shared.
+- Notification acknowledgment history.
+
+Never make a contact's location visible without their explicit permission.
+
+==================================================
+13. COMMUNITY INTELLIGENCE PLATFORM
+==================================================
+
+Build a complete community reporting system.
+
+Users can submit reports about:
+
+- Broken streetlights.
+- Poorly lit roads.
+- Road construction.
+- Damaged footpaths.
+- Isolated public areas.
+- Infrastructure problems.
+- Obstructed public pathways.
+- Public facility access issues.
+- Other relevant travel concerns.
+
+Each report should include:
+
+- Report category.
+- Description.
+- Location.
+- Timestamp.
+- Optional image.
+- Severity assessment.
+- User verification state.
+- Moderation status.
+
+Report statuses:
+
+- Submitted.
+- Pending moderation.
+- Under review.
+- Community corroborated.
+- Verified by moderator.
+- Forwarded to authority.
+- Resolved.
+- Rejected.
+- Expired.
+
+Create an advanced community verification engine.
+
+Use:
+- Independent reports.
+- Spatial proximity.
+- Time windows.
+- Report freshness.
+- Duplicate detection.
+- Image moderation.
+- Moderator review.
+- Reputation signals.
+
+Illustrative threshold:
+
+Three independent corroborating reports within a configurable geographical area and time window may qualify an issue for community corroboration.
+
+Do not treat this as official verification.
+
+Additional innovative features:
+
+A. Report Reliability Intelligence
+
+Detect suspicious patterns, repeated submissions and duplicate content.
+
+B. Evidence Timeline
+
+Show how a report's status changed.
+
+C. Community Contribution Score
+
+Reward useful, validated contributions without incentivizing excessive reporting.
+
+D. Anonymous Reporting
+
+Allow reports without public display of contributor identity.
+
+E. Report Expiration
+
+Older reports lose relevance unless reconfirmed.
+
+F. Geographic Heatmaps
+
+Display aggregated issue density.
+
+G. Report Appeals
+
+Allow users to challenge moderation decisions.
+
+H. Moderation Dashboard
+
+Provide queue management and review tools.
+
+==================================================
+14. CIVIC INFRASTRUCTURE INTELLIGENCE
+==================================================
+
+Turn community reports into actionable infrastructure insights.
+
+Create a civic dashboard.
+
+Features:
+
+- Streetlight issue map.
+- Infrastructure issue heatmap.
+- Reports by geographical area.
+- Open and resolved issue counts.
+- Issue aging.
+- Recurring problem locations.
+- Authority assignment.
+- Maintenance status.
+- Resolution evidence.
+- Response-time analytics.
+- Monthly trend analysis.
+- Exportable reports.
+
+Authority workflow:
+
+1. Receive validated community reports.
+2. Review evidence.
+3. Create an infrastructure issue.
+4. Assign responsible department.
+5. Update maintenance status.
+6. Upload resolution evidence.
+7. Close the issue.
+8. Allow community confirmation.
+
+Add a Smart Infrastructure Priority Engine.
+
+Rank issues based on:
+- Severity.
+- Number of independent reports.
+- Duration unresolved.
+- Geographic concentration.
+- Report freshness.
+- Infrastructure importance.
+
+The engine should support human review.
+
+Create an authority-facing analytics dashboard with maps and charts.
+
+==================================================
+15. NIGHTPULSE AI ASSISTANT
+==================================================
+
+Build an advanced AI assistant powered by Google Gemini.
+
+Name:
+NightPulse AI — Your Journey Intelligence Companion.
+
+The assistant must be context-aware and integrated into the application.
+
+Capabilities:
+
+1. Explain route assessments.
+2. Compare alternative routes.
+3. Summarize recent verified reports.
+4. Explain confidence levels.
+5. Explain missing data.
+6. Help users understand journey settings.
+7. Summarize journey history.
+8. Classify community reports.
+9. Detect duplicate reports.
+10. Generate civic issue summaries.
+11. Answer platform-related questions.
+12. Provide contextual assistance.
+
+Advanced features:
+
+A. Natural Language Journey Planning
+
+Example:
+"Help me compare routes from my college to home around 8 PM."
+
+B. Explainable AI
+
+Example:
+"Why does this route have a lower intelligence score?"
+
+C. Report Understanding
+
+Example:
+"Summarize the infrastructure issues reported near this location."
+
+D. Conversational Analytics
+
+Example:
+"Show me the most frequently reported infrastructure problems this month."
+
+E. AI Report Classification
+
+Suggest a report category and moderation priority.
+
+F. Multilingual Assistant
+
+Support English, Hindi and Kannada initially.
+
+G. Voice Interaction
+
+Add optional speech-to-text and text-to-speech where supported.
+
+H. AI Conversation History
+
+Allow users to view, delete and manage their conversations.
+
+I. AI Source Transparency
+
+Whenever possible, identify the underlying data sources and timestamps.
+
+IMPORTANT AI SAFETY RULES:
+
+- Never invent real-time information.
+- Never fabricate police, hospital or emergency availability.
+- Never claim a route is guaranteed safe.
+- Never invent report verification.
+- Never reveal private information to unauthorized users.
+- Never make emergency decisions autonomously.
+- Clearly label AI-generated suggestions.
+- Distinguish facts from estimates.
+- Require backend authorization before accessing personal data.
+
+If live information is unavailable, explicitly say so.
+
+==================================================
+16. LOW-CONNECTIVITY RESILIENCE ENGINE
+==================================================
+
+This should be one of NightPulse's signature innovations.
+
+Create an Offline-Ready Journey Experience.
+
+Features:
+
+1. Cache the selected route.
+2. Cache essential journey details.
+3. Cache authorized trusted-contact information.
+4. Store last-known location with timestamp and permission.
+5. Queue unsent check-ins.
+6. Queue unsent reports.
+7. Synchronize pending operations when connectivity returns.
+8. Detect stale information.
+9. Display offline status.
+10. Provide battery-efficient operation.
+
+Add a connectivity intelligence panel:
+
+- Online.
+- Weak connectivity.
+- Offline.
+- Synchronizing.
+- Last successful synchronization.
+
+IMPORTANT:
+
+Never claim that an emergency alert was delivered offline.
+
+If no network is available, explain which actions are queued and which require connectivity.
+
+Provide an explicit warning when cached information is outdated.
+
+==================================================
+17. ADVANCED MAP INTELLIGENCE
+==================================================
+
+Build a sophisticated full-screen geospatial experience.
+
+Use Leaflet and OpenStreetMap.
+
+Map layers:
+
+1. Base map.
+2. Alternative routes.
+3. Streetlight locations.
+4. Reported streetlight outages.
+5. Verified community reports.
+6. Public transport locations.
+7. Public facilities.
+8. Open business locations.
+9. Infrastructure issues.
+10. User-controlled location marker.
+11. Selected journey.
+12. Data-confidence visualization.
+
+Features:
+
+- Layer switching.
+- Marker clustering.
+- Custom map markers.
+- Search.
+- Zoom controls.
+- Geolocation.
+- Route highlighting.
+- Interactive segment inspection.
+- Map legend.
+- Geographic filters.
+- Time filters.
+- Report category filters.
+- Map fullscreen mode.
+- Responsive map controls.
+
+Never expose sensitive user locations publicly.
+
+==================================================
+18. PERSONALIZED INTELLIGENCE ENGINE
+==================================================
+
+Create an opt-in personalization system.
+
+Features:
+
+- Preferred journey settings.
+- Saved routes.
+- Frequent destinations.
+- Travel preference learning.
+- Custom notifications.
+- Preferred contact groups.
+- Accessibility preferences.
+- Personal journey insights.
+
+Generate summaries such as:
+
+"Your most frequently selected route has incomplete streetlight data in two segments."
+
+"Three recent infrastructure reports are awaiting review near a saved location."
+
+Only generate personalized insights from data that the user is authorized to access.
+
+==================================================
+19. ADVANCED ANALYTICS AND VISUALIZATION
+==================================================
+
+Create a professional analytics center.
+
+Charts:
+
+- Journey activity over time.
+- Route intelligence score distribution.
+- Lighting coverage trends.
+- Community report categories.
+- Report verification rates.
+- Infrastructure resolution trends.
+- Issue aging.
+- Geographic report distribution.
+- Notification delivery performance.
+- Journey completion statistics.
+
+Use interactive charts with:
+- Tooltips.
+- Filters.
+- Date selection.
+- Drill-down.
+- Export options.
+
+Add a route intelligence comparison dashboard.
+
+Include data quality metrics:
+- Total observations.
+- Missing data percentage.
+- Last updated.
+- Source distribution.
+- Verification distribution.
+- Confidence breakdown.
+
+Do not generate misleading statistics from insufficient samples.
+
+==================================================
+20. ADVANCED INNOVATIVE FEATURES
+==================================================
+
+Build these as additional modular capabilities.
+
+FEATURE A — NIGHTPULSE PREDICTIVE INSIGHTS
+
+Analyze historical, authorized and sufficiently representative infrastructure data.
+
+Identify:
+- Recurring streetlight failures.
+- Repeated infrastructure complaints.
+- Areas with persistent data gaps.
+- Trends in issue resolution.
+
+Display predictions as estimates, not confirmed future events.
+
+FEATURE B — JOURNEY COMPANION MODE
+
+A dedicated simplified interface for active journeys.
+
+Show:
+- Selected destination.
+- Journey progress.
+- Next milestone.
+- Expected arrival.
+- Trusted-contact status.
+- Connectivity.
+- Quick assistance controls.
+
+FEATURE C — SMART ARRIVAL DETECTION
+
+Suggest arrival confirmation when the user approaches their destination, subject to permission and configurable location thresholds.
+
+Require explicit user confirmation where appropriate.
+
+FEATURE D — SAFE-TO-SHARE JOURNEY LINK
+
+Generate an expiring, revocable, access-controlled journey link.
+
+Allow the owner to choose what information is shared.
+
+Do not make public links searchable or permanent.
+
+FEATURE E — CAMPUS SAFETY MODE
+
+A specialized experience for universities.
+
+Features:
+- Campus map.
+- Campus lighting reports.
+- Campus security contacts.
+- Campus journey sharing.
+- Campus infrastructure reporting.
+- Authorized security dashboard.
+- Campus-specific announcements.
+
+FEATURE F — PUBLIC FACILITY DISCOVERY
+
+Show relevant nearby facilities using available map data.
+
+Display source and data freshness.
+
+FEATURE G — ACCESSIBILITY INTELLIGENCE
+
+Consider:
+- Accessible pathways.
+- Footpath conditions.
+- Wheelchair accessibility information.
+- Elevator availability where data exists.
+- Public facility accessibility.
+
+Do not claim accessibility is confirmed without evidence.
+
+FEATURE H — SMART NOTIFICATION PRIORITY
+
+Classify notifications by importance.
+
+Prevent unnecessary notifications.
+
+Allow users to configure preferences.
+
+FEATURE I — JOURNEY MEMORY
+
+Allow users to maintain private notes about frequently used journeys.
+
+FEATURE J — COMMUNITY TRUST INDEX
+
+Show transparent contributor and report-quality signals without exposing personal information.
+
+FEATURE K — INFRASTRUCTURE DIGITAL TWIN
+
+Create a geographic infrastructure visualization showing:
+- Mapped streetlight assets.
+- Reported faults.
+- Maintenance status.
+- Recurring issue clusters.
+- Infrastructure coverage gaps.
+
+Only use available and authorized asset data.
+
+FEATURE L — ENVIRONMENTAL CONTEXT
+
+Where reliable sources exist, display:
+- Weather conditions.
+- Rain-related travel information.
+- Road disruption information.
+- Public transport disruption information.
+
+Label every source and timestamp.
+
+FEATURE M — MULTI-DEVICE EXPERIENCE
+
+Design for future integration with:
+- Android.
+- iOS.
+- Smartwatches.
+- Wearable notification devices.
+
+Do not simulate hardware integrations that are not actually connected.
+
+FEATURE N — PRIVACY TRANSPARENCY CENTER
+
+Show exactly:
+- What information is collected.
+- Why it is collected.
+- How long it is retained.
+- Who can access it.
+- Which sharing permissions are enabled.
+- How to revoke permissions.
+- How to delete data.
+
+FEATURE O — COMMUNITY IMPACT SCORECARD
+
+Display aggregated and privacy-preserving impact metrics:
+- Reports submitted.
+- Reports validated.
+- Infrastructure issues resolved.
+- Average resolution time.
+- Community participation.
+- Coverage improvement.
+
+FEATURE P — INCIDENT TIMELINE
+
+Create a structured timeline of a user's own authorized journey events and notifications.
+
+FEATURE Q — JOURNEY REPLAY
+
+Allow a user to review their own journey milestones and route history, with retention controls.
+
+FEATURE R — MULTILINGUAL ACCESSIBILITY
+
+Provide English, Hindi and Kannada interface options.
+
+FEATURE S — SMART SAVED PLACES
+
+Allow users to save frequently visited destinations with privacy controls.
+
+FEATURE T — SAFETY EDUCATION HUB
+
+Provide practical educational information about:
+- Journey preparation.
+- Vehicle information checks.
+- Digital privacy.
+- Emergency contact configuration.
+- Reporting infrastructure issues.
+- Using the platform responsibly.
+
+==================================================
+21. ADMINISTRATION AND MODERATION CENTER
+==================================================
+
+Build a complete administrative portal.
+
+Pages:
+
+1. Admin Overview.
+2. User Management.
+3. Role Management.
+4. Community Report Moderation.
+5. Infrastructure Issues.
+6. Authority Management.
+7. AI Classification Review.
+8. System Health.
+9. API Integration Status.
+10. Audit Logs.
+11. Notification Logs.
+12. Data Quality Dashboard.
+13. Security Events.
+14. Platform Configuration.
+
+Administrative features:
+
+- Search.
+- Filters.
+- Pagination.
+- Bulk review.
+- Role-based access.
+- Moderation decisions.
+- Report assignment.
+- Status changes.
+- Audit history.
+- Data export.
+- Configuration management.
+
+Never provide normal users with administrator access.
+
+Require appropriate authorization for all sensitive actions.
+
+==================================================
+22. DATABASE DESIGN
+==================================================
+
+Design a normalized PostgreSQL database.
+
+Create tables for:
+
+1. profiles
+2. user_preferences
+3. trusted_contacts
+4. trusted_contact_invitations
+5. journeys
+6. journey_milestones
+7. journey_events
+8. journey_locations
+9. routes
+10. route_segments
+11. route_assessments
+12. safety_observations
+13. streetlights
+14. infrastructure_assets
+15. community_reports
+16. report_evidence
+17. report_verifications
+18. report_moderation
+19. vehicles
+20. vehicle_verification_sessions
+21. emergency_events
+22. notifications
+23. notification_delivery_logs
+24. saved_places
+25. authority_departments
+26. infrastructure_issues
+27. maintenance_updates
+28. ai_conversations
+29. ai_messages
+30. audit_logs
+31. user_consents
+32. privacy_settings
+33. offline_sync_queue
+34. platform_configurations
+
+Create:
+- Primary keys.
+- Foreign keys.
+- Indexes.
+- Constraints.
+- Appropriate timestamps.
+- Status enums or validated status fields.
+- Spatial columns where PostGIS is available.
+- Retention policies.
+
+Use Supabase Row Level Security.
+
+Create policies that ensure:
+- Users access only their own private information.
+- Trusted contacts see only explicitly shared information.
+- Moderators access only assigned moderation capabilities.
+- Authorities access only authorized infrastructure records.
+- Administrators operate through protected administrative permissions.
+
+Avoid storing unnecessary precise location history.
+
+==================================================
+23. BACKEND API ARCHITECTURE
+==================================================
+
+Create a clean versioned REST API.
+
+Suggested endpoints:
+
+Authentication:
+- /api/v1/auth
+- /api/v1/profile
+
+Journeys:
+- /api/v1/journeys
+- /api/v1/journeys/:id
+- /api/v1/journeys/:id/check-ins
+- /api/v1/journeys/:id/events
+- /api/v1/journeys/:id/arrival
+
+Routes:
+- /api/v1/routes/search
+- /api/v1/routes/compare
+- /api/v1/routes/:id
+- /api/v1/routes/:id/assessment
+
+Vehicles:
+- /api/v1/vehicles/verify
+- /api/v1/vehicles/history
+
+Emergency:
+- /api/v1/emergency/alerts
+- /api/v1/emergency/contacts
+
+Community:
+- /api/v1/reports
+- /api/v1/reports/:id
+- /api/v1/reports/:id/verify
+
+Infrastructure:
+- /api/v1/infrastructure
+- /api/v1/infrastructure/issues
+- /api/v1/infrastructure/analytics
+
+AI:
+- /api/v1/ai/chat
+- /api/v1/ai/explain-route
+- /api/v1/ai/classify-report
+- /api/v1/ai/summarize
+
+Notifications:
+- /api/v1/notifications
+
+Analytics:
+- /api/v1/analytics
+
+Administration:
+- /api/v1/admin
+
+Implement:
+- Request validation.
+- Response validation.
+- Authentication middleware.
+- Authorization middleware.
+- Rate limiting.
+- Logging.
+- Error handling.
+- Pagination.
+- Filtering.
+- API documentation.
+- Health checks.
+
+==================================================
+24. SECURITY AND PRIVACY ENGINEERING
+==================================================
+
+Security is a core requirement.
+
+Implement:
+
+- HTTPS.
+- Secure authentication.
+- Supabase RLS.
+- Server-side authorization.
+- Input validation.
+- Output encoding.
+- Rate limiting.
+- Secure headers.
+- CORS configuration.
+- Secret management.
+- Protection against injection attacks.
+- Protection against unauthorized object access.
+- Secure file uploads.
+- Image validation.
+- Audit logs.
+- Session management.
+- Data retention controls.
+- Consent management.
+- Privacy-aware location handling.
+
+Do not log passwords, access tokens, API keys or unnecessary precise location information.
+
+Add a privacy control center.
+
+Users must be able to:
+- Disable optional location sharing.
+- Revoke trusted-contact access.
+- Delete journey history.
+- Delete their account.
+- Export their data.
+- Review notification permissions.
+- Review AI data usage settings.
+
+Never sell or expose personal location data.
+
+==================================================
+25. USER INTERFACE — COMPLETE PAGE INVENTORY
+==================================================
+
+Build these pages with consistent design.
+
+PUBLIC:
+
+1. Landing page.
+2. About NightPulse.
+3. How It Works.
+4. Features.
+5. Privacy.
+6. Safety Education.
+7. Contact.
+8. FAQ.
+
+AUTHENTICATION:
+
+9. Register.
+10. Login.
+11. Password Reset.
+12. Onboarding.
+
+TRAVELLER APPLICATION:
+
+13. Main Dashboard.
+14. Journey Planner.
+15. Route Comparison.
+16. Full-Screen Map.
+17. Journey Details.
+18. Active Journey.
+19. Journey History.
+20. Journey Replay.
+21. Vehicle Verification.
+22. Trusted Circle.
+23. Emergency Center.
+24. Community Reports.
+25. Submit Report.
+26. Report Details.
+27. Saved Places.
+28. AI Assistant.
+29. Analytics.
+30. Notifications.
+31. Profile.
+32. Settings.
+33. Privacy Center.
+
+MODERATION:
+
+34. Moderator Dashboard.
+35. Report Queue.
+36. Report Review.
+37. Community Analytics.
+
+AUTHORITY:
+
+38. Civic Dashboard.
+39. Infrastructure Map.
+40. Issue Management.
+41. Maintenance Workflow.
+42. Civic Analytics.
+
+ADMINISTRATION:
+
+43. Admin Dashboard.
+44. User Management.
+45. Role Management.
+46. Platform Health.
+47. Integration Settings.
+48. Audit Logs.
+49. System Configuration.
+
+Every route must render a complete and intentional interface.
+
+Avoid dead navigation links.
+
+==================================================
+26. COMPONENT SYSTEM
+==================================================
+
+Create reusable components:
+
+- ApplicationSidebar.
+- TopNavigation.
+- MobileNavigation.
+- GlobalSearch.
+- NotificationDropdown.
+- UserProfileMenu.
+- JourneyPlanner.
+- RouteCard.
+- RouteComparison.
+- IntelligenceScore.
+- ConfidenceIndicator.
+- DataFreshnessBadge.
+- MapView.
+- MapLayerSelector.
+- StreetlightMarker.
+- ReportMarker.
+- VehicleVerificationCard.
+- JourneyTimeline.
+- CheckInCard.
+- TrustedContactCard.
+- EmergencyActionPanel.
+- CommunityReportCard.
+- ModerationQueue.
+- AnalyticsChart.
+- AIChatPanel.
+- OfflineStatusIndicator.
+- PrivacyPermissionCard.
+- LoadingSkeleton.
+- EmptyState.
+- ErrorState.
+- ConfirmationDialog.
+- ToastSystem.
+
+Maintain a consistent design system.
+
+==================================================
+27. DATA INTEGRATIONS
+==================================================
+
+Integrate the following providers through modular service adapters.
+
+OpenStreetMap:
+- Map tiles.
+- Geographic information.
+- Public map features.
+
+OSRM / openrouteservice:
+- Route generation.
+- Alternative routes.
+- Distance and duration.
+
+Supabase:
+- Authentication.
+- Database.
+- Realtime.
+- Storage.
+
+Google Gemini:
+- AI assistant.
+- Report classification.
+- Route explanation.
+- Structured intelligence summaries.
+
+Firebase Cloud Messaging:
+- Browser notifications.
+- Push notifications where configured.
+
+Optional providers:
+- Weather.
+- Public transport.
+- Geocoding.
+- Authorized vehicle information.
+- Email and SMS.
+- Civic infrastructure data.
+
+For every integration:
+
+1. Document required environment variables.
+2. Provide a service adapter.
+3. Validate incoming data.
+4. Handle provider failures.
+5. Display data source.
+6. Display timestamps.
+7. Provide a clear unavailable state.
+8. Respect API rate limits.
+9. Never invent provider responses.
+
+==================================================
+28. PERFORMANCE AND RELIABILITY
+==================================================
+
+Optimize for:
+
+- Fast initial loading.
+- Code splitting.
+- Lazy loading.
+- Image optimization.
+- Map performance.
+- Efficient database queries.
+- Pagination.
+- Caching.
+- Responsive rendering.
+- Error boundaries.
+- API timeouts.
+- Retry policies.
+- Background synchronization.
+- Accessible forms.
+
+Support modern browsers.
+
+Avoid unnecessary dependencies.
+
+==================================================
+29. TESTING AND QUALITY ASSURANCE
+==================================================
+
+Create a serious testing strategy.
+
+Unit tests:
+- Route scoring.
+- Confidence calculations.
+- Input validation.
+- Report classification.
+- Permission checks.
+- Journey state transitions.
+
+Integration tests:
+- Authentication.
+- Journey creation.
+- Trusted contact sharing.
+- Report submission.
+- Report moderation.
+- Vehicle verification.
+- Emergency notification workflow.
+
+End-to-end tests:
+- Registration.
+- Login.
+- Journey planning.
+- Route comparison.
+- Starting a journey.
+- Check-in.
+- Arrival confirmation.
+- Community reporting.
+- Privacy settings.
+
+Security tests:
+- Unauthorized access.
+- Cross-user data access.
+- Invalid authentication.
+- Role escalation.
+- Malformed inputs.
+- Rate limiting.
+
+Add loading, empty, offline and failure-state testing.
+
+Do not mark a feature complete simply because its UI renders.
+
+==================================================
+30. DEMONSTRATION MODE
+==================================================
+
+The application must have a polished demonstration mode.
+
+Create clearly labeled demonstration data.
+
+Include:
+- Sample user.
+- Sample journey.
+- Multiple sample routes.
+- Sample vehicle records.
+- Sample infrastructure reports.
+- Sample trusted contacts.
+- Sample analytics.
+- Sample authority dashboard.
+- Sample notifications.
+
+Add a DEMO MODE indicator.
+
+Make the application demonstrable without requiring every third-party integration to be configured.
+
+IMPORTANT:
+
+Demo data must never be mixed silently with live data.
+
+Never claim that a sample vehicle has been officially verified.
+
+Never claim that a sample emergency notification was actually delivered.
+
+Never claim that sample reports represent real incidents.
+
+Provide a clean switch between:
+- Demonstration mode.
+- Live integration mode.
+
+==================================================
+31. SIGNATURE INNOVATION — NIGHTPULSE INTELLIGENCE GRAPH
+==================================================
+
+Create a unified intelligence layer connecting:
+
+- Routes.
+- Route segments.
+- Lighting infrastructure.
+- Community reports.
+- Public facilities.
+- Infrastructure maintenance.
+- Journey events.
+- Data confidence.
+- Time-based context.
+
+The graph should help answer:
+
+- Which route segments have incomplete information?
+- Which infrastructure problems recur?
+- Which community reports are corroborated?
+- Which reports have become outdated?
+- Which infrastructure issues remain unresolved?
+- Which data sources contribute to a route assessment?
+
+Build an interactive visual intelligence explorer.
+
+Show relationships between entities through an interactive graph or connected geographic visualization.
+
+Make this one of the most visually distinctive features of the platform.
+
+==================================================
+32. SIGNATURE INNOVATION — EVIDENCE-BASED ROUTE TRANSPARENCY
+==================================================
+
+Create an evidence panel for every route.
+
+For every route assessment, show:
+
+1. Assessment timestamp.
+2. Route segment.
+3. Evidence source.
+4. Positive indicators.
+5. Infrastructure concerns.
+6. Missing information.
+7. Report freshness.
+8. Confidence.
+9. Calculation explanation.
+10. Limitations.
+
+Example:
+
+Route Intelligence: 76/100
+
+Confidence: Moderate
+
+Evidence:
+- Mapped lighting coverage available for most segments.
+- Several nearby public facilities.
+- One recently corroborated infrastructure concern.
+
+Missing information:
+- Some lighting assets have not been recently verified.
+- Current pedestrian activity is not available.
+
+This example is illustrative, not a real assessment.
+
+The objective is to build trust through transparency rather than exaggerated AI claims.
+
+==================================================
+33. PRODUCT EXPERIENCE AND FINAL POLISH
+==================================================
+
+Make NightPulse feel like a real product.
+
+Requirements:
+
+- Professional brand identity.
+- Premium dashboard.
+- Clear information architecture.
+- Consistent typography.
+- Beautiful cards.
+- Carefully designed maps.
+- Smooth transitions.
+- Accessible color contrast.
+- Keyboard navigation.
+- Mobile-first interactions.
+- Consistent button styles.
+- Consistent forms.
+- Proper empty states.
+- Error recovery.
+- Responsive tables.
+- Contextual help.
+- Guided onboarding.
+
+Avoid:
+- Generic templates.
+- Excessive gradients.
+- Overcrowded dashboards.
+- Fake statistics.
+- Fake emergency success messages.
+- Nonfunctional buttons.
+- Placeholder navigation.
+- Repeated identical cards.
+- Unnecessary animations.
+- Misleading safety guarantees.
+
+==================================================
+34. DEVELOPMENT EXECUTION INSTRUCTIONS
+==================================================
+
+Do not stop after generating a landing page.
+
+Build the complete application.
+
+Follow this sequence:
+
+PHASE 1:
+- Initialize project.
+- Establish architecture.
+- Create design system.
+- Build navigation.
+- Build landing page.
+- Build authentication screens.
+
+PHASE 2:
+- Create dashboard.
+- Build journey planner.
+- Integrate map.
+- Integrate routing.
+- Build route comparison.
+- Build intelligence scoring.
+
+PHASE 3:
+- Build vehicle verification.
+- Build Journey Guardian.
+- Build Trusted Circle.
+- Build emergency center.
+
+PHASE 4:
+- Build community reporting.
+- Build moderation.
+- Build civic infrastructure dashboard.
+- Build geographic analytics.
+
+PHASE 5:
+- Integrate Gemini AI.
+- Build AI assistant.
+- Implement report classification.
+- Implement explainable route assessments.
+
+PHASE 6:
+- Implement offline resilience.
+- Add notifications.
+- Implement privacy center.
+- Add advanced analytics.
+
+PHASE 7:
+- Complete backend.
+- Complete database.
+- Implement RLS.
+- Connect all APIs.
+- Add testing.
+- Optimize performance.
+
+PHASE 8:
+- Finalize responsive layouts.
+- Fix all broken navigation.
+- Fix all TypeScript errors.
+- Verify critical user journeys.
+- Prepare deployment documentation.
+
+Prioritize a working, integrated application over merely creating many screens.
+
+If the platform cannot implement all features in one generation, establish the complete architecture and implement the most important user workflows first, then continue in structured development iterations.
+
+Do not remove already working functionality while implementing additional modules.
+
+==================================================
+35. FINAL ACCEPTANCE CRITERIA
+==================================================
+
+The completed application must satisfy these requirements:
+
+[ ] Premium landing page.
+[ ] Complete application navigation.
+[ ] Responsive mobile interface.
+[ ] Authentication experience.
+[ ] Main dashboard.
+[ ] Interactive map.
+[ ] Route generation.
+[ ] Alternative route comparison.
+[ ] Transparent route intelligence scoring.
+[ ] Confidence and uncertainty indicators.
+[ ] Streetlight visualization.
+[ ] Vehicle verification workflow.
+[ ] Journey monitoring.
+[ ] Milestone-based check-ins.
+[ ] Arrival confirmation.
+[ ] Trusted Circle.
+[ ] Emergency response workflow.
+[ ] Community reporting.
+[ ] Report moderation.
+[ ] Civic infrastructure dashboard.
+[ ] AI assistant.
+[ ] AI report classification.
+[ ] Offline-ready architecture.
+[ ] Notifications.
+[ ] Analytics.
+[ ] Privacy center.
+[ ] Admin dashboard.
+[ ] Database architecture.
+[ ] Backend APIs.
+[ ] Security policies.
+[ ] Error handling.
+[ ] Demo mode.
+[ ] Testing.
+[ ] Deployment instructions.
+
+==================================================
+36. FINAL PRODUCT POSITIONING
+==================================================
+
+NightPulse is not simply another navigation application.
+
+It is a unified journey intelligence and community infrastructure platform.
+
+Its differentiators are:
+
+1. Evidence-based route intelligence instead of simplistic safe/unsafe labels.
+2. Transparent scoring with data confidence.
+3. Pre-boarding vehicle information verification.
+4. Privacy-first journey monitoring.
+5. Milestone-based check-ins.
+6. Trusted Circle coordination.
+7. Community-correlated infrastructure reports.
+8. Civic infrastructure feedback loops.
+9. Low-connectivity resilience.
+10. AI-powered explainability.
+11. Geographic infrastructure intelligence.
+12. A unified experience connecting individual journeys with community-level improvements.
+
+FINAL INSTRUCTION:
+
+Build NightPulse as an exceptional, sophisticated, premium-quality web application.
+
+Think like a startup CTO, senior product designer and experienced engineering team.
+
+Prioritize real functionality, excellent UX, reliable architecture, transparency, security and meaningful innovation.
+
+Do not sacrifice functionality for visual appearance.
+
+Do not sacrifice privacy for convenience.
+
+Do not sacrifice truthful data for impressive demonstrations.
+
+The final result should be impressive enough to demonstrate at an international hackathon and structured well enough to evolve into a real product.
+
+**NIGHTPULSE — Every Journey Deserves Better Intelligence.**
