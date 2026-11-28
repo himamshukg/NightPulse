@@ -767,7 +767,6 @@ export function MapsIntelligenceView({
                   defaultCenter={DEMO_CENTER}
                   defaultZoom={14}
                   mapId="DEMO_MAP_ID"
-                  internalUsageAttributionIds={['gmp_mcp_codeassist_v1_aistudio']}
                   gestureHandling="greedy"
                   colorScheme="DARK"
                   className="w-full h-full"

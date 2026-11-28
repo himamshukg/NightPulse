@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   ArrowRight,
   ChevronDown,
@@ -113,7 +114,12 @@ export function LandingPage({
 
       {/* Hero Section */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <div className="lg:col-span-6 space-y-6">
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4, ease: 'easeOut' }}
+          className="lg:col-span-6 space-y-6"
+        >
           <div className="text-xs font-semibold uppercase tracking-widest text-teal-600 dark:text-teal-400">
             Personal Journey Intelligence · Smart City Safety
           </div>
@@ -171,10 +177,15 @@ export function LandingPage({
               </div>
             </div>
           </div>
-        </div>
+        </motion.div>
 
         {/* Interactive Hero Corridor Preview */}
-        <div className="lg:col-span-6 rounded-2xl border border-slate-200 dark:border-violet-500/25 bg-[#0D0B1A] p-5 text-white shadow-2xl space-y-4">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.97 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.45, delay: 0.1, ease: 'easeOut' }}
+          className="lg:col-span-6 rounded-2xl border border-slate-200 dark:border-violet-500/25 bg-[#0D0B1A] p-5 text-white shadow-2xl space-y-4"
+        >
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs font-semibold text-slate-300">
               Interactive Corridor Intelligence Preview (Bengaluru Sample)
@@ -198,50 +209,74 @@ export function LandingPage({
           </div>
 
           <svg viewBox="0 0 560 220" className="w-full h-52 rounded-xl bg-[#090814] border border-white/10">
-            <path
+            <motion.path
               d="M 45 145 Q 190 50 340 65 T 515 78"
               fill="none"
               stroke={previewRoute === 'A' ? '#14B8A6' : 'rgba(20,184,166,0.28)'}
               strokeWidth={previewRoute === 'A' ? 5 : 3}
+              initial={{ pathLength: 0.3 }}
+              animate={{ pathLength: 1 }}
+              transition={{ duration: 0.9, ease: 'easeInOut' }}
             />
-            <path
+            <motion.path
               d="M 45 145 Q 200 130 330 140 T 515 78"
               fill="none"
               stroke={previewRoute === 'B' ? '#F59E0B' : 'rgba(245,158,11,0.28)'}
               strokeWidth={previewRoute === 'B' ? 5 : 3}
               strokeDasharray="6 4"
+              animate={previewRoute === 'B' ? { strokeDashoffset: [0, -20] } : {}}
+              transition={{ repeat: Infinity, duration: 1.4, ease: 'linear' }}
             />
-            <path
+            <motion.path
               d="M 45 145 Q 205 205 350 185 T 515 78"
               fill="none"
               stroke={previewRoute === 'C' ? '#8B5CF6' : 'rgba(139,92,246,0.28)'}
               strokeWidth={previewRoute === 'C' ? 5 : 3}
+              initial={{ pathLength: 0.3 }}
+              animate={{ pathLength: 1 }}
+              transition={{ duration: 0.9, ease: 'easeInOut' }}
             />
             <circle cx="45" cy="145" r="7" fill="#14B8A6" />
             <circle cx="515" cy="78" r="7" fill="#8B5CF6" />
-            <circle cx="285" cy="138" r="5" fill="#EF4444" />
+            <motion.circle
+              cx="285"
+              cy="138"
+              r="5"
+              fill="#EF4444"
+              animate={{ r: [5, 8, 5], opacity: [0.95, 0.55, 0.95] }}
+              transition={{ repeat: Infinity, duration: 2.2, ease: 'easeInOut' }}
+            />
             <text x="32" y="170" fill="#CBD5E1" fontSize="11">MG Road</text>
             <text x="452" y="60" fill="#CBD5E1" fontSize="11">Indiranagar</text>
             <text x="236" y="160" fill="#FCA5A5" fontSize="10">Outage Cluster</text>
           </svg>
 
-          <div className="rounded-xl bg-[#17152F] border border-white/10 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="space-y-1">
-              <div className="text-sm font-bold" style={{ color: routePreviewData.color }}>
-                {routePreviewData.name}
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={previewRoute}
+              initial={{ opacity: 0, y: 6 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -6 }}
+              transition={{ duration: 0.2 }}
+              className="rounded-xl bg-[#17152F] border border-white/10 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            >
+              <div className="space-y-1">
+                <div className="text-sm font-bold" style={{ color: routePreviewData.color }}>
+                  {routePreviewData.name}
+                </div>
+                <div className="text-xs text-slate-300">{routePreviewData.lighting}</div>
+                <div className="text-xs text-slate-400">{routePreviewData.notes}</div>
               </div>
-              <div className="text-xs text-slate-300">{routePreviewData.lighting}</div>
-              <div className="text-xs text-slate-400">{routePreviewData.notes}</div>
-            </div>
-            <div className="text-left sm:text-right shrink-0">
-              <div className="text-3xl font-bold font-mono tabular-nums text-white">
-                {routePreviewData.score}
-                <span className="text-sm text-slate-400">/100</span>
+              <div className="text-left sm:text-right shrink-0">
+                <div className="text-3xl font-bold font-mono tabular-nums text-white">
+                  {routePreviewData.score}
+                  <span className="text-sm text-slate-400">/100</span>
+                </div>
+                <div className="text-xs text-teal-400 font-medium">{routePreviewData.confidence}</div>
               </div>
-              <div className="text-xs text-teal-400 font-medium">{routePreviewData.confidence}</div>
-            </div>
-          </div>
-        </div>
+            </motion.div>
+          </AnimatePresence>
+        </motion.div>
       </section>
 
       {/* Public Section Switcher Content */}
@@ -319,12 +354,17 @@ export function LandingPage({
             { tab: 'community', icon: Radio, title: 'Community & Civic Twin', desc: '3-report spatial corroboration, moderation queue & municipal work orders.' },
             { tab: 'ai', icon: Sparkles, title: 'Multimodal Gemini Studio', desc: 'Voice Guardian Live API, Search/Maps grounding, TTS, Image & Video tools.' },
             { tab: 'emergency', icon: Lock, title: 'Emergency Response', desc: 'Honest delivery tracking, pre-activation disclosure & India 112/1091 directory.' },
-          ].map((card) => {
+          ].map((card, idx) => {
             const Icon = card.icon;
             return (
-              <button
+              <motion.button
                 key={card.tab}
                 type="button"
+                initial={{ opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.28, delay: idx * 0.04 }}
+                whileHover={{ y: -4 }}
+                whileTap={{ scale: 0.99 }}
                 onClick={() => onNavigateTab(card.tab)}
                 className="text-left rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-[#17152F] p-5 hover:border-teal-400 transition group"
               >
@@ -333,7 +373,7 @@ export function LandingPage({
                 </div>
                 <h3 className="mt-4 text-base font-bold text-slate-900 dark:text-white">{card.title}</h3>
                 <p className="mt-1.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">{card.desc}</p>
-              </button>
+              </motion.button>
             );
           })}
         </div>
@@ -356,13 +396,23 @@ export function LandingPage({
                   className="w-full flex items-center justify-between px-5 py-4 text-left text-sm font-semibold text-slate-900 dark:text-white"
                 >
                   <span>{item.q}</span>
-                  <ChevronDown className={`h-4 w-4 transition ${isOpen ? 'rotate-180 text-teal-400' : ''}`} />
+                  <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${isOpen ? 'rotate-180 text-teal-400' : ''}`} />
                 </button>
-                {isOpen && (
-                  <div className="px-5 pb-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-white/5 pt-3">
-                    {item.a}
-                  </div>
-                )}
+                <AnimatePresence initial={false}>
+                  {isOpen && (
+                    <motion.div
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: 'auto', opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.22 }}
+                      className="overflow-hidden"
+                    >
+                      <div className="px-5 pb-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-white/5 pt-3">
+                        {item.a}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
               </div>
             );
           })}

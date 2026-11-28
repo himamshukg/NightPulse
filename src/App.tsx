@@ -567,6 +567,22 @@ export default function App() {
           )}
           {(!sidebarCollapsed || isMobile) && (darkMode ? 'Light Theme' : 'Dark Theme')}
         </button>
+
+        {isMobile && (
+          <div className="pt-2">
+            {user ? (
+              <button
+                type="button"
+                onClick={handleSignOut}
+                className="w-full flex items-center gap-2 rounded-xl border border-slate-200 dark:border-white/10 px-3 py-2 text-xs font-semibold text-rose-500"
+              >
+                <LogOut className="h-3.5 w-3.5" /> Sign Out ({user.displayName || user.email})
+              </button>
+            ) : (
+              <GoogleSignInButton onClick={handleGoogleSignIn} loading={signingIn} label="Sign in with Google" />
+            )}
+          </div>
+        )}
       </div>
     </div>
   );
@@ -581,7 +597,7 @@ export default function App() {
             <span>
               Google Maps demo-key quota exceeded or map authorization failed. Switched to schematic corridor fallback.{' '}
               <a
-                href="https://developers.google.com/maps/ai/ai-studio?utm_campaign=gmp_mcp_codeassist_v1_aistudio#quota_exceeded_errors"
+                href="https://developers.google.com/maps/documentation/javascript/error-messages#over-quota-map-error"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline font-bold"
