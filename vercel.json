@@ -9,8 +9,56 @@
   ],
   "routes": [
     {
-      "src": "/^api\\/v1\\/(.*)$",
-      "dest": "/api/v1/$1.ts"
+      "src": "/^api/v1/health$",
+      "dest": "/api/v1/health.ts"
+    },
+    {
+      "src": "/^api/v1/ai/chat$",
+      "dest": "/api/v1/ai/chat.ts"
+    },
+    {
+      "src": "/^api/v1/ai/classify-report$",
+      "dest": "/api/v1/ai/classify-report.ts"
+    },
+    {
+      "src": "/^api/v1/ai/ground-search$",
+      "dest": "/api/v1/ai/ground-search.ts"
+    },
+    {
+      "src": "/^api/v1/ai/ground-maps$",
+      "dest": "/api/v1/ai/ground-maps.ts"
+    },
+    {
+      "src": "/^api/v1/ai/explain-route$",
+      "dest": "/api/v1/ai/explain-route.ts"
+    },
+    {
+      "src": "/^api/v1/ai/analyze-image$",
+      "dest": "/api/v1/ai/analyze-image.ts"
+    },
+    {
+      "src": "/^api/v1/ai/tts$",
+      "dest": "/api/v1/ai/tts.ts"
+    },
+    {
+      "src": "/^api/v1/ai/image$",
+      "dest": "/api/v1/ai/image.ts"
+    },
+    {
+      "src": "/^api/v1/ai/video$",
+      "dest": "/api/v1/ai/video.ts"
+    },
+    {
+      "src": "/^api/v1/routes/assess$",
+      "dest": "/api/v1/routes/assess.ts"
+    },
+    {
+      "src": "/^api/v1/reports/corroborate$",
+      "dest": "/api/v1/reports/corroborate.ts"
+    },
+    {
+      "src": "/^api/v1/config/maps$",
+      "dest": "/api/v1/config/maps.ts"
     },
     {
       "src": "/(.*)",
