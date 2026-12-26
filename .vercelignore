@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Git
+.git/
+.gitignore
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Source (will be built separately)
+src/
+public/
+
+# Tests
+*.test.ts
+
+# Firebase
+DRAFT_firestore.rules
+firebase-applet-config.json
+security_spec.md
+.bun
+
+# Lock files (Vercel handles this)
+bun.lock
+package-lock.json

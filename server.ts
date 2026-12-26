@@ -50,8 +50,12 @@ CRITICAL SAFETY RULES:
 3. Explicitly distinguish observed/mapped data from estimates, and highlight missing information or low confidence.
 4. Keep guidance practical, calm, and structured. Support English, Hindi, or Kannada when requested.`;
 
+// For Vercel serverless functions compatibility
+let serverExports: express.Application | null = null;
+
 async function startServer() {
   const app = express();
+  serverExports = app;
   app.use(express.json({ limit: '15mb' }));
 
   // Health & Capability Status

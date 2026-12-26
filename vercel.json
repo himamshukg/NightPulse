@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "type": "node",
+      "src": "api/v1/health.ts",
+      "dest": ".vercel_build_output/functions/api/v1/health.js"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/^api\\/v1\\/(.*)$",
+      "dest": "/api/v1/$1.ts"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "index.html"
+    }
+  ],
+  "functions": {
+    "api/**/*.ts": {
+      "maxDuration": 300,
+      "memory": 1024
+    }
+  }
+}
